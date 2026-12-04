@@ -1,0 +1,76 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: 'p1',
+    name: 'Flutter UI Kit',
+    price: 29.00,
+    category: 'Design',
+    imagePath: 'assets/images/item_1.png',
+    description:
+        'Reusable Material 3 component templates, typography scales, and responsive layout helpers.',
+  ),
+  Product(
+    id: 'p2',
+    name: 'Dart State Mastery',
+    price: 39.50,
+    category: 'Courses',
+    imagePath: 'assets/images/item_2.png',
+    description:
+        'Hands-on lessons covering records, sealed classes, streams, and predictable state updates.',
+  ),
+  Product(
+    id: 'p3',
+    name: 'Accessible Icons Pack',
+    price: 14.00,
+    category: 'Assets',
+    imagePath: 'assets/images/item_3.png',
+    description:
+        'High-contrast vector icons sized for comfortable 48x48dp touch targets and clear labels.',
+  ),
+  Product(
+    id: 'p4',
+    name: 'Responsive Grid Starter',
+    price: 19.00,
+    category: 'Templates',
+    imagePath: 'assets/images/item_4.png',
+    description:
+        'Adaptive catalog layout switching between list, two-column grid, and three-column grid.',
+  ),
+  Product(
+    id: 'p5',
+    name: 'Theme System Workbook',
+    price: 24.00,
+    category: 'Guides',
+    imagePath: 'assets/images/item_5.png',
+    description:
+        'Practical guide to ColorScheme.fromSeed, semantic roles, and light/dark mode toggles.',
+  ),
+  Product(
+    id: 'p6',
+    name: 'Testing Widgets Lab',
+    price: 22.50,
+    category: 'Courses',
+    imagePath: 'assets/images/item_6.png',
+    description:
+        'Write reliable widget and golden tests for layouts, navigation flows, and edge states.',
+  ),
+  Product(
+    id: 'p7',
+    name: 'Motion & Transitions Kit',
+    price: 18.00,
+    category: 'Design',
+    imagePath: 'assets/images/item_7.png',
+    description:
+        'Subtle page transitions and stateful micro-interactions tuned for smooth frame rates.',
+  ),
+  Product(
+    id: 'p8',
+    name: 'Clean Architecture Notes',
+    price: 27.00,
+    category: 'Guides',
+    imagePath: 'assets/images/item_8.png',
+    description:
+        'Structured notes on separating models, data sources, reusable widgets, and screens.',
+  ),
+];
